@@ -1,0 +1,3 @@
+# Current state — 2026-11-29
+
+M00 documentation bootstrap COMPLETE. M01 initial static paper/source audit documented, PARTIAL: original paper release commit correspondence, resolved configs, implementation details and actual host compatibility outstanding. M02 source fidelity + host feasibility design recommended, HOLD for Owner review. No executable source authored or training run. Upstream candidate frozen for audit 90ad2f0da267cb8f3133051b8b9ad1299ae41e64; no claim this is 2025 experiment commit. Source project and old PPO project independent. No checkpoint accepted; official ONNX path identified but bytes and deploy behavior unverified. A reproduction planning ACTIVE; B improvement HOLD; WBT / robot deployment HOLD. No runtime GO. 
